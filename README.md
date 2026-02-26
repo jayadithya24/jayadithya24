@@ -6,14 +6,6 @@
 
 ---
 
-## 🚀 Current Project
-
-🔐 **PhishGuard – AI-Powered Phishing Detection System**
-
-• Detects phishing URLs using Machine Learning
-• Built with React, Node.js, Express, MongoDB
-
----
 
 ## 🌱 Currently Learning
 
