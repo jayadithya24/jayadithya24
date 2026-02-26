@@ -38,8 +38,7 @@ All my projects are available at:
 
 ## 🌐 Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://linkedin.com/)
-[![Instagram](https://img.shields.io/badge/Instagram-red?logo=instagram)](https://instagram.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jayadithya%20G%20Salian-blue?logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/jayadithya-g-salian-9b7599336/)
 
 ---
 
