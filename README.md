@@ -36,9 +36,23 @@ All my projects are available at:
 
 ## 🛠️ Languages and Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,js,html,css,git,github,vscode" />
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=react" height="50" />
+<img src="https://skillicons.dev/icons?i=nodejs" height="50" />
+<img src="https://skillicons.dev/icons?i=express" height="50" />
+<img src="https://skillicons.dev/icons?i=mongodb" height="50" />
+<img src="https://skillicons.dev/icons?i=js" height="50" />
+<img src="https://skillicons.dev/icons?i=html" height="50" />
+<img src="https://skillicons.dev/icons?i=css" height="50" />
+<img src="https://skillicons.dev/icons?i=python" height="50" />
+<img src="https://skillicons.dev/icons?i=git" height="50" />
+<img src="https://skillicons.dev/icons?i=github" height="50" />
+<img src="https://skillicons.dev/icons?i=vscode" height="50" />
+<img src="https://skillicons.dev/icons?i=postman" height="50" />
+
 </p>
+
 
 ---
 
